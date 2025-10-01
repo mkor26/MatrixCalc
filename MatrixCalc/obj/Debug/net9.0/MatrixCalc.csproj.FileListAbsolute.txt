@@ -1,0 +1,15 @@
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\bin\Debug\net9.0\MatrixCalc.exe
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\bin\Debug\net9.0\MatrixCalc.deps.json
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\bin\Debug\net9.0\MatrixCalc.runtimeconfig.json
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\bin\Debug\net9.0\MatrixCalc.dll
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\bin\Debug\net9.0\MatrixCalc.pdb
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\MatrixCalc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\MatrixCalc.AssemblyInfoInputs.cache
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\MatrixCalc.AssemblyInfo.cs
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\MatrixCalc.csproj.CoreCompileInputs.cache
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\MatrixCalc.sourcelink.json
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\MatrixCalc.dll
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\refint\MatrixCalc.dll
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\MatrixCalc.pdb
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\MatrixCalc.genruntimeconfig.cache
+C:\Users\mkor2\Desktop\Учебы\ПрограммированиеКорпоративныхСистем\MatrixCalc\MatrixCalc\MatrixCalc\obj\Debug\net9.0\ref\MatrixCalc.dll
